@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Asymptotic Neumann Pólya Bounds for Large-Shadow Non-Convex Exterior-Nontrapping Domains and Small-Hole Multiply-Connected Domains via Mirror Duality and Tiered-Harmonic Minorants"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: "2026-12-20"
+version: "1.0"
+repository-code: "https://github.com/mik-tf/polya-neumann-nonconvex-tiered"
+license: CC-BY-4.0
+keywords:
+  - "Pólya's conjecture"
+  - "Neumann Laplacian"
+  - "Weyl asymptotics"
+  - "non-convex domains"
+  - "multiply-connected domains"
+  - "exterior scattering"
+  - "tiered-harmonic minorants"
+  - "Lean 4"

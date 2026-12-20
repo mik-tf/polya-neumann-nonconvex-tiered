@@ -1,0 +1,16 @@
+=========================================================================
+Exact Rational, C99-to-Lean Handoff, and SHA-256 Integrity Crosscheck
+=========================================================================
+[PASS] Symplectic 0-PO threshold verified: 319/384 = 0.83072917
+[PASS] C99 -> Lean witness witness_3d_peanut85_c99_certified: 8740/10000 <= 0.874038, 4*L2 >= 1.079757 > 1
+[PASS] C99 -> Lean witness witness_3d_starP4_45_c99_certified: 8868/10000 <= 0.886894, 4*L2 >= 1.103350 > 1
+[PASS] C99 -> Lean witness witness_2d_peanut75_c99_certified: 8531/10000 <= 0.853156, 4*L2 >= 1.041234 > 1
+[PASS] C99 -> Lean witness witness_2d_cassini101_c99_certified: 8641/10000 <= 0.864156, 4*L2 >= 1.061509 > 1
+[PASS] C99 -> Lean witness witness_2d_4star25_c99_certified: 8868/10000 <= 0.886842, 4*L2 >= 1.103350 > 1
+[PASS] C99 MT-401 log verified (FMA=0, -O0 == -O2, zero libm)
+[PASS] results/build_and_parity.log passed
+[PASS] results/verify_neumann_balls.txt passed
+[PASS] results/verify_neumann_bem.txt passed (3-level + 5-level convergence order)
+[PASS] Lean 4 verified (74/74 theorems, standard axioms only, LEANCHECKER_EXIT=0)
+[PASS] SHA256SUMS.txt verified (23/23 files)
+ALL CROSSCHECK INTEGRITY AND EXACT-RATIONAL TESTS PASSED.

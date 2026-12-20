@@ -1,0 +1,84 @@
+'PolyaNeumannNonconvex.cos2_sq_add_sin2_sq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.circle_cauchy_schwarz_sq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.taylor_quad_lower_bound' depends on axioms: [propext]
+'PolyaNeumannNonconvex.unit_circle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.signed_mul_ge_neg' does not depend on any axioms
+'PolyaNeumannNonconvex.trig_prod_identities' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_mean_eq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_zero_at_zero' does not depend on any axioms
+'PolyaNeumannNonconvex.p3p_deriv_zero_at_zero' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_convex_surplus' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_trig_fourier_eq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_R2_ge_one_hundredth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.p3p_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.p3p_harmonic_bounds' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_third_deriv_bound' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_anchor_intervals_ordered' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_mean_eq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_zero_at_zero' does not depend on any axioms
+'PolyaNeumannNonconvex.p2fl_convex_surplus' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_two_square_identity' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_ge_neg_floor' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_c1_gt_neg_floor' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_third_deriv_bound' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_anchor_intervals_ordered' depends on axioms: [propext]
+'PolyaNeumannNonconvex.vaaler3_mean_eq' depends on axioms: [propext]
+'PolyaNeumannNonconvex.vaaler3_convex_surplus' depends on axioms: [propext]
+'PolyaNeumannNonconvex.vaaler4_convex_surplus' depends on axioms: [propext]
+'PolyaNeumannNonconvex.fejer_riesz_deg3_expand' depends on axioms: [propext]
+'PolyaNeumannNonconvex.vaaler3Rat_ge_neg_nine_hundredths_plus_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaNeumannNonconvex.vaaler3_ge_neg_nine_hundredths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.vaaler3_harmonic_bounds' depends on axioms: [propext]
+'PolyaNeumannNonconvex.pareto_convex_family_bounds' does not depend on any axioms
+'PolyaNeumannNonconvex.pareto_convex_family_mean' depends on axioms: [propext]
+'PolyaNeumannNonconvex.inv2pi_bracket' depends on axioms: [propext]
+'PolyaNeumannNonconvex.anchor_interval_cert' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_anchor_margins' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_convexity_margins' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p3p_sawtooth_minorant_of_min_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaNeumannNonconvex.p2fl_anchor_margins' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_convexity_margins' depends on axioms: [propext]
+'PolyaNeumannNonconvex.p2fl_sawtooth_minorant_of_min_principle' depends on axioms: [propext]
+'PolyaNeumannNonconvex.isLowerAsymp_mono' depends on axioms: [propext]
+'PolyaNeumannNonconvex.fin_psd_sum_nonneg' does not depend on any axioms
+'PolyaNeumannNonconvex.positive_operator_trace_drop_neumann' does not depend on any axioms
+'PolyaNeumannNonconvex.positive_operator_trace_drop_dirichlet' does not depend on any axioms
+'PolyaNeumannNonconvex.tiered_unitarity_per_state_deg2' does not depend on any axioms
+'PolyaNeumannNonconvex.tiered_unitarity_per_state_deg3' does not depend on any axioms
+'PolyaNeumannNonconvex.tiered_harmonic_identity_deg2' depends on axioms: [propext]
+'PolyaNeumannNonconvex.tiered_harmonic_identity_deg3' depends on axioms: [propext]
+'PolyaNeumannNonconvex.tieredLB2_convex' does not depend on any axioms
+'PolyaNeumannNonconvex.tieredLB3_convex' depends on axioms: [propext]
+'PolyaNeumannNonconvex.symplectic_p2fl_single_bounce_lb' depends on axioms: [propext]
+'PolyaNeumannNonconvex.symplectic_p2fl_threshold' depends on axioms: [propext]
+'PolyaNeumannNonconvex.theorem_neumann_master_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_strict_polya' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_p2fl_tiered_zero_po' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_p2fl_symplectic_zero_po' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_p3plus_tiered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_vaaler3_tiered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_convex_p2fl_zero_po' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_convex_p3plus_all_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_convex_vaaler3_all_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_convex_vaaler4_dim2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.theorem_neumann_multiply_connected_bracketing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaNeumannNonconvex.corollary_dirichlet_tiered_unified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.witness_3d_peanut85_c99_certified' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_3d_starP4_45_c99_certified' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_2d_peanut75_c99_certified' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_2d_cassini101_c99_certified' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_2d_4star25_c99_certified' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_convex_hull_touching_all_dim' depends on axioms: [propext]
+'PolyaNeumannNonconvex.witness_multiply_connected_general_convex' depends on axioms: [propext]
+'PolyaNeumannNonconvex.toyPolyNeumannModel_strict_polya' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaNeumannNonconvex.toyPolyNeumannModelQ_strict_polya' depends on axioms: [propext, Classical.choice, Quot.sound]

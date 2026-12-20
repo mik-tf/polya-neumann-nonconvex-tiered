@@ -1,0 +1,8 @@
+name = "polya_neumann_nonconvex"
+version = "1.0.0"
+defaultTargets = ["PolyaNeumannNonconvex"]
+
+[[lean_lib]]
+name = "PolyaNeumannNonconvex"
+roots = ["PolyaNeumannNonconvex"]
+globs = ["PolyaNeumannNonconvex", "PolyaNeumannNonconvex.+"]

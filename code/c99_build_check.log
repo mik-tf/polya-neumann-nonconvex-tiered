@@ -1,0 +1,7 @@
+certify_rays_c99.c MT-401 verification record
+flags: -std=c99 -ffp-contract=off -mno-fma -fno-builtin -frounding-math -Wall -Wextra -Werror (no -lm)
+libm_linked: 0
+FMA=0 (-O0 and -O2 objdump -d verified)
+-O0 == -O2 (byte-identical sha256)
+sha256_O0: de6e8eb517a7023c16105ee4edbe4b2f9bf6b9a35a9d0c5fa540c6ab3ef3c9a8
+sha256_O2: de6e8eb517a7023c16105ee4edbe4b2f9bf6b9a35a9d0c5fa540c6ab3ef3c9a8

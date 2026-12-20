@@ -1,0 +1,90 @@
+import PolyaNeumannNonconvex
+
+/-!
+# Complete Axiom Audit for PolyaNeumannNonconvex
+
+Verifies that EVERY exported theorem across `Minorants.lean`, `SawtoothBounds.lean`,
+and `TieredAssembly.lean` depends ONLY on standard Lean 4 kernel axioms
+(`propext`, `Classical.choice`, `Quot.sound`) with zero `sorryAx`,
+zero `native_decide`, and zero custom axioms.
+-/
+
+-- Minorants.lean
+#print axioms PolyaNeumannNonconvex.cos2_sq_add_sin2_sq
+#print axioms PolyaNeumannNonconvex.circle_cauchy_schwarz_sq
+#print axioms PolyaNeumannNonconvex.taylor_quad_lower_bound
+#print axioms PolyaNeumannNonconvex.unit_circle_bounds
+#print axioms PolyaNeumannNonconvex.signed_mul_ge_neg
+#print axioms PolyaNeumannNonconvex.trig_prod_identities
+#print axioms PolyaNeumannNonconvex.p3p_mean_eq
+#print axioms PolyaNeumannNonconvex.p3p_zero_at_zero
+#print axioms PolyaNeumannNonconvex.p3p_deriv_zero_at_zero
+#print axioms PolyaNeumannNonconvex.p3p_convex_surplus
+#print axioms PolyaNeumannNonconvex.p3p_trig_fourier_eq
+#print axioms PolyaNeumannNonconvex.p3p_R2_ge_one_hundredth
+#print axioms PolyaNeumannNonconvex.p3p_nonneg
+#print axioms PolyaNeumannNonconvex.p3p_harmonic_bounds
+#print axioms PolyaNeumannNonconvex.p3p_third_deriv_bound
+#print axioms PolyaNeumannNonconvex.p3p_anchor_intervals_ordered
+#print axioms PolyaNeumannNonconvex.p2fl_mean_eq
+#print axioms PolyaNeumannNonconvex.p2fl_zero_at_zero
+#print axioms PolyaNeumannNonconvex.p2fl_convex_surplus
+#print axioms PolyaNeumannNonconvex.p2fl_two_square_identity
+#print axioms PolyaNeumannNonconvex.p2fl_ge_neg_floor
+#print axioms PolyaNeumannNonconvex.p2fl_c1_gt_neg_floor
+#print axioms PolyaNeumannNonconvex.p2fl_third_deriv_bound
+#print axioms PolyaNeumannNonconvex.p2fl_anchor_intervals_ordered
+#print axioms PolyaNeumannNonconvex.vaaler3_mean_eq
+#print axioms PolyaNeumannNonconvex.vaaler3_convex_surplus
+#print axioms PolyaNeumannNonconvex.vaaler4_convex_surplus
+#print axioms PolyaNeumannNonconvex.fejer_riesz_deg3_expand
+#print axioms PolyaNeumannNonconvex.vaaler3Rat_ge_neg_nine_hundredths_plus_margin
+#print axioms PolyaNeumannNonconvex.vaaler3_ge_neg_nine_hundredths
+#print axioms PolyaNeumannNonconvex.vaaler3_harmonic_bounds
+#print axioms PolyaNeumannNonconvex.pareto_convex_family_bounds
+#print axioms PolyaNeumannNonconvex.pareto_convex_family_mean
+
+-- SawtoothBounds.lean
+#print axioms PolyaNeumannNonconvex.inv2pi_bracket
+#print axioms PolyaNeumannNonconvex.anchor_interval_cert
+#print axioms PolyaNeumannNonconvex.p3p_anchor_margins
+#print axioms PolyaNeumannNonconvex.p3p_convexity_margins
+#print axioms PolyaNeumannNonconvex.p3p_sawtooth_minorant_of_min_principle
+#print axioms PolyaNeumannNonconvex.p2fl_anchor_margins
+#print axioms PolyaNeumannNonconvex.p2fl_convexity_margins
+#print axioms PolyaNeumannNonconvex.p2fl_sawtooth_minorant_of_min_principle
+
+-- TieredAssembly.lean
+#print axioms PolyaNeumannNonconvex.isLowerAsymp_mono
+#print axioms PolyaNeumannNonconvex.fin_psd_sum_nonneg
+#print axioms PolyaNeumannNonconvex.positive_operator_trace_drop_neumann
+#print axioms PolyaNeumannNonconvex.positive_operator_trace_drop_dirichlet
+#print axioms PolyaNeumannNonconvex.tiered_unitarity_per_state_deg2
+#print axioms PolyaNeumannNonconvex.tiered_unitarity_per_state_deg3
+#print axioms PolyaNeumannNonconvex.tiered_harmonic_identity_deg2
+#print axioms PolyaNeumannNonconvex.tiered_harmonic_identity_deg3
+#print axioms PolyaNeumannNonconvex.tieredLB2_convex
+#print axioms PolyaNeumannNonconvex.tieredLB3_convex
+#print axioms PolyaNeumannNonconvex.symplectic_p2fl_single_bounce_lb
+#print axioms PolyaNeumannNonconvex.symplectic_p2fl_threshold
+#print axioms PolyaNeumannNonconvex.theorem_neumann_master_surplus
+#print axioms PolyaNeumannNonconvex.theorem_neumann_strict_polya
+#print axioms PolyaNeumannNonconvex.theorem_neumann_p2fl_tiered_zero_po
+#print axioms PolyaNeumannNonconvex.theorem_neumann_p2fl_symplectic_zero_po
+#print axioms PolyaNeumannNonconvex.theorem_neumann_p3plus_tiered
+#print axioms PolyaNeumannNonconvex.theorem_neumann_vaaler3_tiered
+#print axioms PolyaNeumannNonconvex.theorem_neumann_convex_p2fl_zero_po
+#print axioms PolyaNeumannNonconvex.theorem_neumann_convex_p3plus_all_dim
+#print axioms PolyaNeumannNonconvex.theorem_neumann_convex_vaaler3_all_dim
+#print axioms PolyaNeumannNonconvex.theorem_neumann_convex_vaaler4_dim2
+#print axioms PolyaNeumannNonconvex.theorem_neumann_multiply_connected_bracketing
+#print axioms PolyaNeumannNonconvex.corollary_dirichlet_tiered_unified
+#print axioms PolyaNeumannNonconvex.witness_3d_peanut85_c99_certified
+#print axioms PolyaNeumannNonconvex.witness_3d_starP4_45_c99_certified
+#print axioms PolyaNeumannNonconvex.witness_2d_peanut75_c99_certified
+#print axioms PolyaNeumannNonconvex.witness_2d_cassini101_c99_certified
+#print axioms PolyaNeumannNonconvex.witness_2d_4star25_c99_certified
+#print axioms PolyaNeumannNonconvex.witness_convex_hull_touching_all_dim
+#print axioms PolyaNeumannNonconvex.witness_multiply_connected_general_convex
+#print axioms PolyaNeumannNonconvex.toyPolyNeumannModel_strict_polya
+#print axioms PolyaNeumannNonconvex.toyPolyNeumannModelQ_strict_polya

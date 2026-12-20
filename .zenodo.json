@@ -1,0 +1,33 @@
+{
+  "title": "Asymptotic Neumann Pólya Bounds for Large-Shadow Non-Convex Exterior-Nontrapping Domains and Small-Hole Multiply-Connected Domains via Mirror Duality and Tiered-Harmonic Minorants",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-neumann-nonconvex-tiered",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Let Omega in R^d (d >= 2) be a bounded open domain with smooth boundary and Neumann Laplacian counting function N_N(Omega, k^2). Without invoking Ivrii's open periodic-billiard conjecture, we establish unconditional asymptotic boundary surpluses N_N(Omega, k^2) >= W_d(Omega, k^2) + c(Omega) B_d(Omega, k^2) + o(k^{d-1}) with explicit c(Omega) > 0 across two open regimes: (1) smooth large-shadow non-convex exterior-nontrapping domains in all dimensions d >= 3 via a mirror delta'-interaction inside-outside spectral duality (Theorem 1), higher-order reflected Ralston Gaussian beams on Neumann exteriors (Theorem 2), a degree-2 small-floor rational minorant P_2^{fl,rat} with exact two-square sum-of-squares floor >= -18/625, and an exact symplectic single-bounce shadow reduction rho^(1) - rho^(2) <= rho - rho^(1) <= 1 - rho^(1), proving strict asymptotic Neumann Polya with zero periodic-orbit theorems whenever rho^(1)(Omega) > 319/384, certified analytically via hull-contact fraction and rigorously by a standalone ISO C99 zero-libm directed-rounding interval certifier (0 FMA, byte-identical -O0 == -O2) on deeply pinched 3D non-convex shapes (3D Peanut eps = 0.85 and 3D Star P_4 eps = 0.45); and (2) smooth weakly convex domains in all d >= 2 (c_d = 39/125 and 1/3 zero-PO, 9/25 via pure non-negative degree-3 minorant P_3^{+,rat}, 1/2 in all d >= 2 via Vaaler P_3^V + Vorobets, and 3/5 in d = 2 via Vaaler P_4^V + Glutsyuk-Kudryashov) together with small-hole multiply-connected smooth domains punctured by holes of total boundary area < c_out |dOmega_out| in all d >= 2. Simply connected planar examples are subsumed by Tang and Wang (arXiv:2612.14211, arXiv:2610.13139) and serve solely to illustrate the scattering tiers and validate the Burton-Miller boundary-element verifier. The finite rational and OrderedField algebraic core is machine-checked in standalone zero-Mathlib Lean 4 (PolyaNeumannNonconvex, 74 exported theorems, zero sorry, leanchecker exit 0).",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Neumann Laplacian",
+    "Weyl asymptotics",
+    "non-convex domains",
+    "multiply-connected domains",
+    "exterior scattering",
+    "tiered-harmonic minorants",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

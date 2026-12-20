@@ -1,0 +1,27 @@
+=========================================================================
+Exact Rational Minorant & SOS Certificate Verifier (Zero Float Proof)
+=========================================================================
+[PASS] Machin pi certificate: 392699/125000 < pi < 3141593/1000000
+[PASS] P3+rat Fourier identity: mu0 = 17/50 = 0.34, a = [Fraction(11, 50), Fraction(1, 10), Fraction(1, 50)], b = [Fraction(37, 200), Fraction(-1, 40), Fraction(-9, 200)], P(0)=P'(0)=0
+[PASS] P3+rat positivity: R2(t) >= 48/100 - sqrt(1313)/100 - sqrt(97)/100 > 1/100 > 0
+[PASS] P3+rat harmonic bounds: r2^2=17/1600 < (33/320)^2, r3^2=97/40000 < (197/4000)^2, c1 >= 1501/8000 > 0
+[PASS] P3+rat uniform |g3'''(t)| <= 9779/4000 < 5/2
+[PASS] P3+rat anchor 1 (t=21/25, delta=1/50): kappa >= 19/100, |g'| < kappa*delta, g >= 7.63626116e-05 > 0
+[PASS] P3+rat anchor 2 (t=68/25, delta=1/20): kappa >= 9/100, |g'| < kappa*delta, g >= 4.11217771e-03 > 0
+[PASS] P3+rat anchor 3 (t=17/4, delta=1/20): kappa >= 7/20, |g'| < kappa*delta, g >= 3.97875364e-03 > 0
+[PASS] P2fl_rat 2-square SOS floor: P2fl + 18/625 = (8/25)(s - 3/10)^2 + (14/125)(1 - c)^2 >= 0
+[PASS] P2fl_rat uniform |g2'''(t)| <= 141/125 < 6/5
+[PASS] P2fl_rat anchor 1 (t=37/20, delta=1/20): kappa >= 4/25, |g'| < kappa*delta, g >= 1.06265980e-03 > 0
+[PASS] P2fl_rat anchor 2 (t=4, delta=1/20): kappa >= 29/100, |g'| < kappa*delta, g >= 1.75337221e-03 > 0
+[PASS] Vaaler P3^V Fejer-Riesz SOS floor: P3^V(x) + 9/100 >= 71/50000 - 3*|1/(4pi)-199/2500| > 0
+[PASS] Vaaler P3^V harmonic bounds: r2 <= 149/1000, r3 <= 13/200
+[PASS] Exact symplectic 0-PO threshold: 4*L_2(P_2^{fl,rat}) > 1 iff rho^(1) > 319/384 (0.830729)
+
+--- Exact Rational Verification of C99 Interval-Certified 0-PO Witnesses ---
+  3D Peanut eps=0.85 (d=3)    : rho1_lo=437/500 > 319/384 ==> 4*L2(P2fl) >= 84356/78125 = 1.079757 > 1 [PASS]
+  3D Star P4 eps=0.45 (d=3)   : rho1_lo=2217/2500 > 319/384 ==> 4*L2(P2fl) >= 430996/390625 = 1.103350 > 1 [PASS]
+  2D Peanut eps=0.75          : rho1_lo=8531/10000 > 319/384 ==> 4*L2(P2fl) >= 406732/390625 = 1.041234 > 1 [PASS]
+  2D Cassini b/a=1.01         : rho1_lo=8641/10000 > 319/384 ==> 4*L2(P2fl) >= 414652/390625 = 1.061509 > 1 [PASS]
+  2D 4-star eps=0.25          : rho1_lo=2217/2500 > 319/384 ==> 4*L2(P2fl) >= 430996/390625 = 1.103350 > 1 [PASS]
+
+ALL EXACT RATIONAL CERTIFICATES PASSED (ZERO FLOATING-POINT DEPENDENCY).

@@ -1,0 +1,9 @@
+.lake/
+.build_verify/
+__pycache__/
+*.o
+*.out
+*.aux
+*.log
+!results/build_and_parity.log
+!code/c99_build_check.log

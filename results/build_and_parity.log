@@ -1,0 +1,18 @@
+=== Build & Parity Verification (2026-12-20T07:37:39Z) ===
+Host: Linux x86_64
+GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[PASS] certify_rays_c99: zero libm linkage (readelf -d clean)
+[PASS] certify_rays_c99 -O0: FMA=0
+[PASS] certify_rays_c99 -O2: FMA=0
+[PASS] certify_rays_c99: -O0 == -O2 byte-identical (sha256=de6e8eb517a7023c16105ee4edbe4b2f9bf6b9a35a9d0c5fa540c6ab3ef3c9a8)
+[PASS] verify_neumann_balls -O0: FMA=0
+[PASS] verify_neumann_balls -O2: FMA=0
+[PASS] verify_neumann_balls: -O0 == -O2 byte-identical (sha256=0a7b2145571567ce6af9955fbfbfb3d50e19162900add3bdfbe8983e50161c3a)
+[PASS] verify_neumann_bem -O0: FMA=0
+[PASS] verify_neumann_bem -O2: FMA=0
+[PASS] verify_neumann_bem: -O2 completed with FMA=0 (sha256=fe2d20414b909f5da167c659c2578d176de71d1c561c3f715357bd2952adde87)
+[PASS] verify_rays_tiered -O0: FMA=0
+[PASS] verify_rays_tiered -O2: FMA=0
+[PASS] verify_rays_tiered: -O0 == -O2 byte-identical (sha256=06309e8966977521a4b28bc641fbab6d8f40021acb9268958730e4c1ae4c60d4)
+[PASS] verify_minorants_exact.py completed
+ALL BUILD AND PARITY CHECKS PASSED.
