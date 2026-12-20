@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Neumann eigenvalues; Weyl law; non-convex domains; multiply-connected domains; exterior scattering; tiered-harmonic minorants; Lean 4.
 
-*Version 1.0, 2026-12-20. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-20. DOI: [doi:10.5281/zenodo.25454864](https://doi.org/10.5281/zenodo.25454864). This text is licensed under CC BY 4.0.*
 
 # Turning a free-edge drum inside out {#sec.mirror}
 

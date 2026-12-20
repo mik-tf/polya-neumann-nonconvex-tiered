@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Neumann Laplacian; Weyl asymptotics; non-convex domains; multiply-connected domains; exterior scattering; Lean 4.
 
-*Version 1.0, 2026-12-20. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-20. DOI: [doi:10.5281/zenodo.25454864](https://doi.org/10.5281/zenodo.25454864). This work is licensed under CC BY 4.0.*
 
 # Introduction and Scope {#sec.intro}
 
@@ -690,7 +690,7 @@ Without invoking Ivrii's periodic-billiard conjecture, Theorem 1 establishes the
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/polya-neumann-nonconvex-tiered; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/polya-neumann-nonconvex-tiered (DOI: 10.5281/zenodo.25454864).
 
 Table 8 lists the four directories of the companion repository and their contents.
 
